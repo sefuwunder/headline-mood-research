@@ -1,5 +1,8 @@
 # Mood-scoring bibliography
 
+## 2026-12-11 — literature scan
+- [Language measures correlate with other measures used to study emotion](https://par.nsf.gov/biblio/10636814) — Ong, Okland, Freedman & Beer, 2025 — across three multimodal datasets, dictionary valence (LIWC-22, NRC, Lexical Suite, ANEW, VADER) tracks self- and observer-report consistently and results barely vary by dictionary, but discrete-emotion (anger/fear/sadness) language measures do not track facial cues. Verdict: watch — reassuring for the HN pessimism↔optimism valence axis (dictionary choice is not the weak link), a caution for the Guardian fear↔hope axis: discrete fear counts are the noisier construct, which argues for keeping fear tiers coarse and validating against headlines, as the Friday re-staging does.
+
 ## 2026-12-10 — literature scan
 - [Negativity drives online news consumption](https://pmc.ncbi.nlm.nih.gov/articles/PMC10202797/) — Robertson, Pröllochs, Schwarzenegger, Pärnamets, Van Bavel & Feuerriegel, 2023 — 22,743 randomized headline A/B tests on Upworthy (Nature Human Behaviour): each additional negative word raised click-through 2.3%, and discrete fear words (NRC lexicon) significantly raised CTR while joy words lowered it. Verdict: watch — causal, headline-domain evidence that fear words carry measurable signal (same family as the listed Gligorić et al. 2023, which shares the Upworthy corpus); it validates the fear↔hope axis rather than supplying a scoring method, and its supplementary negation-handling and alternative-dictionary robustness checks are directly portable to our Friday re-staging practice.
 
