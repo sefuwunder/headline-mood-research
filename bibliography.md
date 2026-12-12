@@ -1,5 +1,8 @@
 # Mood-scoring bibliography
 
+## 2026-12-12 — literature scan
+- [Portable Features for Classifying Emotional Text](http://aclweb.org/anthology/N/N12/N12-1071.pdf) — Saif Mohammad, 2012 — on SemEval-2007 newspaper headlines, NRC-10 affect-lexicon features beat n-grams cross-domain (headlines→blogs) and add significant gains in-domain; fear is among the best-agreed, best-detected emotions. Verdict: watch — validates a small hand-kept fear lexicon on headlines specifically and argues coverage (larger lexicon) matters more than feature cleverness; no new mechanism to adopt beyond the already-listed NRC resources.
+
 ## 2026-12-11 — literature scan
 - [Language measures correlate with other measures used to study emotion](https://par.nsf.gov/biblio/10636814) — Ong, Okland, Freedman & Beer, 2025 — across three multimodal datasets, dictionary valence (LIWC-22, NRC, Lexical Suite, ANEW, VADER) tracks self- and observer-report consistently and results barely vary by dictionary, but discrete-emotion (anger/fear/sadness) language measures do not track facial cues. Verdict: watch — reassuring for the HN pessimism↔optimism valence axis (dictionary choice is not the weak link), a caution for the Guardian fear↔hope axis: discrete fear counts are the noisier construct, which argues for keeping fear tiers coarse and validating against headlines, as the Friday re-staging does.
 
