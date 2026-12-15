@@ -1,5 +1,8 @@
 # Mood-scoring bibliography
 
+## 2026-12-15 — literature scan
+- [Bad News or Mad News? Sentiment Scoring of Negativity, Fear, and Anger in News Content](https://ideas.repec.Org/a/sae/anname/v659y2015i1p108-121.html) — Soroka, Young & Balmas, 2015 — dictionary-based scoring of ~55,000 front-page news stories with four affect lexicons (one general negativity, three fear/anger): fear and anger are distinct, separable measures in news content, negativity tracks anger more than fear, and that gap is driven by a small set of foreign-policy words in the anger dictionaries. Verdict: watch — direct news-domain evidence that a fear lexicon measures something narrower than general negativity (our Guardian axis, not a valence axis), and a caution that a handful of domain words can dominate a dictionary score, which is exactly what the Friday re-staging checks before any word is applied; no borrowable word list or tier values.
+
 ## 2026-12-12 — literature scan
 - [Portable Features for Classifying Emotional Text](http://aclweb.org/anthology/N/N12/N12-1071.pdf) — Saif Mohammad, 2012 — on SemEval-2007 newspaper headlines, NRC-10 affect-lexicon features beat n-grams cross-domain (headlines→blogs) and add significant gains in-domain; fear is among the best-agreed, best-detected emotions. Verdict: watch — validates a small hand-kept fear lexicon on headlines specifically and argues coverage (larger lexicon) matters more than feature cleverness; no new mechanism to adopt beyond the already-listed NRC resources.
 
