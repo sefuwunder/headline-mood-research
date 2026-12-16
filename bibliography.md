@@ -1,5 +1,8 @@
 # Mood-scoring bibliography
 
+## 2026-12-16 — literature scan
+- [Detecting Sentiment toward Emerging Infectious Diseases on Social Media: A Validity Evaluation of Dictionary-Based Sentiment Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9180278/) — Lee, Ma, Meng, Zhuang & Peng, 2022 — off-the-shelf dictionaries (LIWC, ANEW, SentiWordNet variants) vs manual coding of 7,799 Ebola tweets: substantial inconsistency, partly explained by textual features such as negation (also intensifiers/diminishers, irrealis, sarcasm); neutral defined as no emotional expression, kept distinct from mixed pos=neg. Verdict: watch — short-text validity caution supporting our negation handling and Friday manual re-staging of every proposed word against real headlines; tweet domain and no borrowable tiers, and its neutral-vs-mixed distinction is a useful check on our neutral counts.
+
 ## 2026-12-15 — literature scan
 - [Bad News or Mad News? Sentiment Scoring of Negativity, Fear, and Anger in News Content](https://ideas.repec.Org/a/sae/anname/v659y2015i1p108-121.html) — Soroka, Young & Balmas, 2015 — dictionary-based scoring of ~55,000 front-page news stories with four affect lexicons (one general negativity, three fear/anger): fear and anger are distinct, separable measures in news content, negativity tracks anger more than fear, and that gap is driven by a small set of foreign-policy words in the anger dictionaries. Verdict: watch — direct news-domain evidence that a fear lexicon measures something narrower than general negativity (our Guardian axis, not a valence axis), and a caution that a handful of domain words can dominate a dictionary score, which is exactly what the Friday re-staging checks before any word is applied; no borrowable word list or tier values.
 
