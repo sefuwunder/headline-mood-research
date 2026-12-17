@@ -1,5 +1,8 @@
 # Mood-scoring bibliography
 
+## 2026-12-17 — literature scan
+- [Lexpansion: Evaluating Dictionary Based Lexicon Expansion for Social Media Analysis](https://workshop-proceedings.icwsm.org/pdf/2025_33.pdf) — Bahgat, Wilson & Magdy, 2025 — dictionary definitions as BERT input features to classify unseen terms into categorical-lexicon categories; expansion accuracy/coverage/labelling consistency depend on dictionary noise, size, structure and curation, and dictionary-based expansion is robust overall. Verdict: watch — a lower-cost candidate-generation route than embedding expansion (de Vries 2022, Kim 2023) for growing the fear/hope and pessimism/optimism lists, but social-media domain and categorical labels only, so any generated candidates still need the Friday headline re-staging before adoption.
+
 ## 2026-12-16 — literature scan
 - [Detecting Sentiment toward Emerging Infectious Diseases on Social Media: A Validity Evaluation of Dictionary-Based Sentiment Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9180278/) — Lee, Ma, Meng, Zhuang & Peng, 2022 — off-the-shelf dictionaries (LIWC, ANEW, SentiWordNet variants) vs manual coding of 7,799 Ebola tweets: substantial inconsistency, partly explained by textual features such as negation (also intensifiers/diminishers, irrealis, sarcasm); neutral defined as no emotional expression, kept distinct from mixed pos=neg. Verdict: watch — short-text validity caution supporting our negation handling and Friday manual re-staging of every proposed word against real headlines; tweet domain and no borrowable tiers, and its neutral-vs-mixed distinction is a useful check on our neutral counts.
 
