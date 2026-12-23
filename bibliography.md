@@ -227,3 +227,6 @@ distilled into entries below when they land.
 
 ## 2026-12-22 — literature scan
 - [Constructing a dictionary for the automated identification of discrete emotions in news content](https://socius-org.github.io/sentibank/archive/DED.html) — Fioroni, Hasell, Soroka & Weeks, 2022 — Discrete Emotions Dictionary: only 113 unigrams across anger/anxiety/sadness/optimism, kept only if ≥85% of 50 sampled NYT sentences expressed the intended emotion; higher precision than LIWC on political news. Verdict: watch — proof a small, contextually validated list beats a large unvalidated one, which is our exact design bet; the 85%-in-context test is a portable check for ambivalence-skip candidates, and its anxiety/optimism categories map onto our fear and optimism poles, though the wordlist itself is campaign-news-specific.
+
+## 2026-12-23 — literature scan
+- [Developing and validating the self-transcendent emotion dictionary for text analysis](https://doi.org/10.1371/journal.pone.0239050) — Ji & Raney, 2020 — STED: 351 words/phrases for awe/admiration/elevation/gratitude/inspiration/hope, built by word-fitness ratings then validated on essays and ~4,000 human-coded NYT articles; hope is an explicit subscale, but the construct is broader than our fear↔hope pole and phrases don't fit the exact-match scorer. Verdict: watch.
